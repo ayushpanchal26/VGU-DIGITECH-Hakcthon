@@ -1,0 +1,4 @@
+@import "tailwindcss";
+.input {
+  @apply w-full p-3 rounded-xl bg-[#0f172a] border border-gray-700 text-gray-200 outline-none;
+}
